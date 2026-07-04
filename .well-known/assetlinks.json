@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.komzak.starsaviors",
+      "sha256_cert_fingerprints": [
+        "B8:41:E0:D9:C5:3B:1C:87:4F:92:32:78:FF:28:6B:C1:36:C9:00:87:60:63:3B:BA:3B:3B:80:B6:05:D5:99:5E"
+      ]
+    }
+  }
+]
