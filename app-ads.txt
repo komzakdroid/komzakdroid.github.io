@@ -1,0 +1,4 @@
+# app-ads.txt — MagicForge Studio
+# Authorizes Google AdMob to sell ads for our apps (IAB Tech Lab spec).
+# Star Saviors: Cosmic Quest — com.komzak.starsaviors
+google.com, pub-5019478262301125, DIRECT, f08c47fec0942fa0
